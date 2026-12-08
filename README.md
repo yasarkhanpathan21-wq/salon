@@ -39,4 +39,4 @@ npm run build
 3. Build command: `npm run build` — Output directory: `dist`.
 4. SPA routing is pre-configured so refreshing `/admin` works out of the box:
    - Vercel uses `vercel.json`
-   - Netlify uses `public/_redirects`
+   - Netlify uses `public/_redirects`.
